@@ -134,7 +134,7 @@ sharing any of your own data.
 
 - **Request a demo:** [products.cyphite.com/oneview](https://products.cyphite.com/oneview#demo)
 - **Email:** [contact@cyphite.com](mailto:contact@cyphite.com)
-- **Also from CYPHITE:** [AEGIS](https://github.com/Krypt0Hunter/cyphite-aegis), the platform that
+- **Also from CYPHITE:** [AEGIS](https://github.com/KaarthikeyenG/cyphite-aegis), the platform that
   finds and fixes the issues OneView measures.
 
 ## Licence
